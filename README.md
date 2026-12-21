@@ -18,6 +18,6 @@ A free dashboard for airdrop hunters: track every testnet you farm, tick off dai
 ![Quest tab](preview/quest.png)
 
 ## Engine
-This repository is a **showcase only**. The Airdrop Hunter engine and source code are kept in a **private** repository.
+This repository is a **showcase only**. The Airdrop Hunter Dashboard engine and source code are kept in a **private** repository.
 
 Want the engine? Ask me on X: [@megan_selap86](https://x.com/megan_selap86).
