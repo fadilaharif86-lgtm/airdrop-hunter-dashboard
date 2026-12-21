@@ -2,7 +2,7 @@
 
 A free dashboard for airdrop hunters: track every testnet you farm, tick off daily check-ins, see which quests are still open, and share your progress on X or in your group.
 
-**Open the app:** _(link coming soon)_
+**Open the app:** https://airdrop-hunter-dashboard.pages.dev
 
 ![Dashboard](preview/dashboard.png)
 
